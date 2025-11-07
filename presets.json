@@ -1,0 +1,172 @@
+{
+  "slate-ember": {
+    "dotsOptions": {
+      "color": "#a3a3a3",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#111111"
+    },
+    "cornersSquareOptions": {
+      "color": "#3f3f46",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#f97316",
+      "type": "square"
+    }
+  },
+  "ink-lime": {
+    "dotsOptions": {
+      "color": "#d4d4d4",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#0b0b0b"
+    },
+    "cornersSquareOptions": {
+      "color": "#1f2937",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#84cc16",
+      "type": "square"
+    }
+  },
+  "charcoal-cyan": {
+    "dotsOptions": {
+      "color": "#cbd5e1",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#0f172a"
+    },
+    "cornersSquareOptions": {
+      "color": "#334155",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#22d3ee",
+      "type": "square"
+    }
+  },
+  "night-sky": {
+    "dotsOptions": {
+      "color": "#e2e8f0",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#0b1120"
+    },
+    "cornersSquareOptions": {
+      "color": "#1e293b",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#38bdf8",
+      "type": "square"
+    }
+  },
+  "graphite-gold": {
+    "dotsOptions": {
+      "color": "#d6d3d1",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#0a0a0a"
+    },
+    "cornersSquareOptions": {
+      "color": "#262626",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#f59e0b",
+      "type": "square"
+    }
+  },
+  "espresso-rose": {
+    "dotsOptions": {
+      "color": "#e7e5e4",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#121212"
+    },
+    "cornersSquareOptions": {
+      "color": "#3a3a3a",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#fb7185",
+      "type": "square"
+    }
+  },
+  "plum-ice": {
+    "dotsOptions": {
+      "color": "#fafafa",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#09090b"
+    },
+    "cornersSquareOptions": {
+      "color": "#3f3f46",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#a78bfa",
+      "type": "square"
+    }
+  },
+  "forest-mint": {
+    "dotsOptions": {
+      "color": "#e5e7eb",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#0b0f0c"
+    },
+    "cornersSquareOptions": {
+      "color": "#1f2937",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#34d399",
+      "type": "square"
+    }
+  },
+  "cocoa-orange": {
+    "dotsOptions": {
+      "color": "#e5e7eb",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#161514"
+    },
+    "cornersSquareOptions": {
+      "color": "#3f3f46",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#fb923c",
+      "type": "square"
+    }
+  },
+  "mono-high": {
+    "dotsOptions": {
+      "color": "#000000",
+      "type": "rounded"
+    },
+    "backgroundOptions": {
+      "color": "#ffffff"
+    },
+    "cornersSquareOptions": {
+      "color": "#000000",
+      "type": "square"
+    },
+    "cornersDotOptions": {
+      "color": "#000000",
+      "type": "square"
+    }
+  }
+}

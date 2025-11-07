@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="QR-generator">
+      <div class="frame">
+        <div class="text-wrapper">QR-Code-Generator</div>
+        <p class="create-aesthetic-qr">Create aesthetic qr-codes with custom styles and export as SVG or PNG ! &lt;3</p>
+      </div>
+      <div class="preview">
+        <div class="div">Preview</div>
+        <div class="line"></div>
+        <div class="qr-code-wrapper" id="qr-preview">
+          <p class="placeholder-text">Enter content to generate QR code</p>
+        </div>
+      </div>
+      <div class="group-wrapper" id="download-svg">
+        <div class="group">
+          <div class="material-symbols">⬇</div>
+          <div class="text-wrapper-2">SVG</div>
+        </div>
+      </div>
+      <div class="div-wrapper" id="download-png">
+        <div class="group">
+          <div class="material-symbols">⬇</div>
+          <div class="text-wrapper-2">PNG</div>
+        </div>
+      </div>
+      <div class="frame-2">
+        <div class="text-wrapper-3">Content URL</div>
+        <input type="text" id="content-input" class="frame-3" placeholder="Enter URL or text to encode" />
+      </div>
+      <div class="frame-4">
+        <div class="text-wrapper-4">Logo Upload</div>
+        <input type="file" id="logo-input" accept="image/svg+xml,image/png,image/jpeg" style="display: none;" />
+        <div class="frame-5" id="logo-select-btn">
+          <div class="text-wrapper-5" id="logo-text">Upload SVG file</div>
+        </div>
+      </div>
+      <div class="frame-6">
+        <div class="text-wrapper-6">Style</div>
+        <select id="style-select" class="frame-7">
+          <option value="">Loading presets...</option>
+        </select>
+      </div>
+      <div class="by-saans">&nbsp;&nbsp;by Saans <span class="heart">♥</span></div>
+    </div>
+    <script type="importmap">
+    {
+        "imports": {
+            "qr-code-styling": "https://esm.sh/qr-code-styling@1.6.0"
+        }
+    }
+    </script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
